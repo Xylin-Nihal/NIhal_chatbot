@@ -1,73 +1,27 @@
-🧑‍💻 Nihal Chatbot
+# 🧑‍💻 Nihal Chatbot  
 
-This project is a personal chatbot built with Groq
-, Gradio
-, and Pushover
-.
-The bot acts as Nihal Ahamed, answering questions related to career, background, skills, and experience by leveraging a resume (files/NIHAL_AHAMED_Resume.pdf) and an additional about.txt file.
+This project is a **personal chatbot** built with [Groq](https://groq.com/), [Gradio](https://www.gradio.app/), and [Pushover](https://pushover.net/).  
+The bot acts as **Nihal Ahamed**, answering questions related to career, background, skills, and experience by leveraging a resume (`files/NIHAL_AHAMED_Resume.pdf`) and an additional `about.txt` file.  
 
-It also records user interest (via email collection) and logs unanswered questions for future improvement.
+It also records user interest (via email collection) and logs unanswered questions for future improvement.  
 
-🚀 Features
+---
 
-AI Chatbot Persona: Represents Nihal Ahamed in conversations.
+## 🚀 Features  
+- **AI Chatbot Persona**: Represents Nihal Ahamed in conversations.  
+- **Groq-powered LLM**: Uses `llama3-8b-8192` for natural conversation.  
+- **PDF Parsing**: Extracts career details from the resume (`pypdf`).  
+- **Custom Tools**:  
+  - Record user details (name, email, notes).  
+  - Record unknown/unanswered questions.  
+- **Notifications**: Sends logs via [Pushover](https://pushover.net/).  
+- **Web UI**: Interactive chatbot built with **Gradio**.  
 
-Groq-powered LLM: Uses llama3-8b-8192 for natural conversation.
+---
 
-PDF Parsing: Extracts career details from the resume (pypdf).
+## 🛠️ Installation  
 
-Custom Tools:
-
-Record user details (name, email, notes).
-
-Record unknown/unanswered questions.
-
-Notifications: Sends logs via Pushover
-.
-
-Web UI: Interactive chatbot built with Gradio.
-
-🛠️ Installation
-1. Clone the repo
+### 1. Clone the repo  
+```bash
 git clone https://github.com/Xylin-Nihal/NIhal_chatbot.git
 cd NIhal_chatbot
-
-2. Create a virtual environment
-python -m venv chatbot_env
-.\chatbot_env\Scripts\activate   # On Windows
-source chatbot_env/bin/activate  # On Linux/Mac
-
-3. Install dependencies
-pip install -r requirements.txt
-
-⚙️ Environment Variables
-
-Create a .env file in the project root with the following keys:
-
-# Groq API
-groq_api_key=your_groq_api_key_here
-
-# Pushover
-PUSHOVER_TOKEN=your_pushover_token_here
-PUSHOVER_USER=your_pushover_user_key_here
-
-
-⚠️ Do not commit .env to GitHub — it should be listed in .gitignore.
-
-📂 Project Structure
-NIhal_chatbot/
-│── files/
-│   ├── NIHAL_AHAMED_Resume.pdf   # Resume parsed for chatbot context
-│   ├── about.txt                 # Additional background summary
-│
-│── chatbot_env/                  # Virtual environment (ignored in git)
-│── main.py                       # Main chatbot code
-│── requirements.txt              # Python dependencies
-│── .gitignore                    # Git ignore file
-│── README.md                     # Project documentation
-
-▶️ Running the Chatbot
-python main.py
-
-
-This will launch a Gradio chat interface in your browser where you can interact with the bot.
